@@ -1,0 +1,33 @@
+# Freedom Glass — Realme UI 7 / Android 16 — no-root RRO test build
+
+This is a **runtime resource overlay (RRO)** targeting `com.android.systemui`.
+It uses only resource overrides; it does not modify `/system`, `/vendor`, `/product`, or `/system_ext`.
+
+## What it attempts to change
+- translucent SystemUI / notification-shade colors
+- glass-like dark surfaces
+- QS tile tints and dividers
+- warm accent colors
+
+## Important
+Realme/OPPO SystemUI is OEM-specific. Android RRO only works for resources that the target exposes to overlays. Therefore this package is a **device-test build**, not a guaranteed Realme C71 compatibility claim.
+
+If the overlay installs but `cmd overlay enable` rejects it, disable/uninstall it; do not force it.
+
+## LADB
+After the APK is downloaded to `/sdcard/Download/FreedomGlass-SystemUI.apk`:
+
+```sh
+pm install -r /sdcard/Download/FreedomGlass-SystemUI.apk
+cmd overlay enable --user 0 com.ezflexz.freedomglass.systemui
+cmd overlay list | grep -i freedom
+```
+
+Rollback:
+
+```sh
+cmd overlay disable --user 0 com.ezflexz.freedomglass.systemui
+pm uninstall --user 0 com.ezflexz.freedomglass.systemui
+```
+
+If SystemUI does not refresh immediately, reboot normally. Do not run any system-file replacement command.
