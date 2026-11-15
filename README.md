@@ -31,3 +31,14 @@ pm uninstall --user 0 com.ezflexz.freedomglass.systemui
 ```
 
 If SystemUI does not refresh immediately, reboot normally. Do not run any system-file replacement command.
+
+---
+
+## Ownership and credits
+
+- **Project owner / creator:** Shiva Putti
+- **GitHub:** [@puttishiva147](https://github.com/puttishiva147)
+- **Repository:** [puttishiva147/My-glass-](https://github.com/puttishiva147/My-glass-)
+- **Documentation reviewed:** 15 November 2026
+
+Repository creation time and latest source update are maintained by GitHub repository metadata and commit history. The documentation review date above is not a substitute for either timestamp. Third-party libraries, APIs, trademarks and platform components retain their respective owners' rights and licence terms.
