@@ -22,13 +22,15 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '8.10'
+          gradle-version: '8.11.1'
 
       - name: Build APK
-        run: gradle assembleDebug --no-daemon
+        run: gradle --no-daemon :app:assembleDebug
 
       - name: Upload Freedom Glass APK
         uses: actions/upload-artifact@v4
         with:
           name: FreedomGlass-SystemUI-debug
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 14
