@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.ezflexz.freedomglass.systemui">
+    <overlay
+        android:targetPackage="com.android.systemui"
+        android:isStatic="false"
+        android:priority="10" />
+    <application android:hasCode="false" android:label="Freedom Glass • SystemUI" />
+</manifest>
