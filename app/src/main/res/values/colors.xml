@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common AOSP SystemUI resource names. OEM SystemUI may use different names. -->
+    <color name="notification_panel_solid_background">#CC101114</color>
+    <color name="notification_shade_background_color">#CC101114</color>
+    <color name="notification_material_background_dark_color">#CC17191D</color>
+    <color name="notification_material_background_color">#CCF4F5F7</color>
+    <color name="notification_ripple_tinted_color">#35FFFFFF</color>
+    <color name="notification_ripple_untinted_color">#25000000</color>
+    <color name="qs_tile_tint_active">#FFFFFFFF</color>
+    <color name="qs_tile_tint_inactive">#B8FFFFFF</color>
+    <color name="qs_tile_tint_unavailable">#66FFFFFF</color>
+    <color name="qs_tile_divider">#26FFFFFF</color>
+    <color name="system_bar_background_semi_transparent">#55101114</color>
+    <color name="system_bar_background_transparent">#00101114</color>
+    <color name="system_primary_color">#FFE2B884</color>
+    <color name="system_secondary_color">#FFC9A96E</color>
+    <color name="keyguard_affordance">#FFFFFFFF</color>
+    <color name="batterymeter_frame_color">#66FFFFFF</color>
+    <color name="batterymeter_charge_color">#FFFFFFFF</color>
+    <color name="batterymeter_bolt_color">#FFFFFFFF</color>
+</resources>
