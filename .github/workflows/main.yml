@@ -1,5 +1,8 @@
 name: Build Freedom Glass RRO
 
+permissions:
+  contents: write
+
 on:
   workflow_dispatch:
   push:
